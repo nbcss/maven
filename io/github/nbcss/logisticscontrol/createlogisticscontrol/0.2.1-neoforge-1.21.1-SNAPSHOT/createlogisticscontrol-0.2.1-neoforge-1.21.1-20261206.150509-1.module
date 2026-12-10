@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.nbcss.logisticscontrol",
+    "module": "createlogisticscontrol",
+    "version": "0.2.1-neoforge-1.21.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createlogisticscontrol-0.2.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createlogisticscontrol-0.2.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 164136,
+          "sha512": "aac8cec29ffb3a4fdc0a90183a332665d1ebf06ee694d2549979fab93d4990227f6002ae3cbab267dedd27943f5497d051639f35c02aea3537a2fc0b1019cfe9",
+          "sha256": "01d4a7dcb51109682a32a9826801dbb661a6252c62c879168f2c76f819e09f5f",
+          "sha1": "4ba9d5d500b8ec271f391a174850edc28ce1cf13",
+          "md5": "9430c94f7aaa5c56cd8ac9b14886c6a6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createlogisticscontrol-0.2.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createlogisticscontrol-0.2.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 164136,
+          "sha512": "aac8cec29ffb3a4fdc0a90183a332665d1ebf06ee694d2549979fab93d4990227f6002ae3cbab267dedd27943f5497d051639f35c02aea3537a2fc0b1019cfe9",
+          "sha256": "01d4a7dcb51109682a32a9826801dbb661a6252c62c879168f2c76f819e09f5f",
+          "sha1": "4ba9d5d500b8ec271f391a174850edc28ce1cf13",
+          "md5": "9430c94f7aaa5c56cd8ac9b14886c6a6"
+        }
+      ]
+    }
+  ]
+}

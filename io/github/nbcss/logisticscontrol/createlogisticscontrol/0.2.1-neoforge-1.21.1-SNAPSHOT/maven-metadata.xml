@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>io.github.nbcss.logisticscontrol</groupId>
+  <artifactId>createlogisticscontrol</artifactId>
+  <versioning>
+    <lastUpdated>20261206150509</lastUpdated>
+    <snapshot>
+      <timestamp>20261206.150509</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>0.2.1-neoforge-1.21.1-20261206.150509-1</value>
+        <updated>20261206150509</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>0.2.1-neoforge-1.21.1-20261206.150509-1</value>
+        <updated>20261206150509</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>0.2.1-neoforge-1.21.1-20261206.150509-1</value>
+        <updated>20261206150509</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>0.2.1-neoforge-1.21.1-SNAPSHOT</version>
+</metadata>
