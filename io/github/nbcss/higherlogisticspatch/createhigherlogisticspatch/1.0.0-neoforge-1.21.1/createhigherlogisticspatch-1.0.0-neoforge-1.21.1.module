@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.nbcss.higherlogisticspatch",
+    "module": "createhigherlogisticspatch",
+    "version": "1.0.0-neoforge-1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createhigherlogisticspatch-1.0.0-neoforge-1.21.1.jar",
+          "url": "createhigherlogisticspatch-1.0.0-neoforge-1.21.1.jar",
+          "size": 32892,
+          "sha512": "029cdb0fcbf115e6f2351480efc4a6a70ae70758f6430325821af82ce4274761684c8590a3091315954d05037caff7ac125e130ad3d9ad508a3a0fe83333b07e",
+          "sha256": "f40f525361e523935f6f5b25143b20ce510ca06a8eb0f14ebcd1d72530d75c90",
+          "sha1": "0a8f0ea15ba3635d369971569c46e5579f213eb7",
+          "md5": "b8de910aa5cd5cdc1c2bcea2085180db"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createhigherlogisticspatch-1.0.0-neoforge-1.21.1.jar",
+          "url": "createhigherlogisticspatch-1.0.0-neoforge-1.21.1.jar",
+          "size": 32892,
+          "sha512": "029cdb0fcbf115e6f2351480efc4a6a70ae70758f6430325821af82ce4274761684c8590a3091315954d05037caff7ac125e130ad3d9ad508a3a0fe83333b07e",
+          "sha256": "f40f525361e523935f6f5b25143b20ce510ca06a8eb0f14ebcd1d72530d75c90",
+          "sha1": "0a8f0ea15ba3635d369971569c46e5579f213eb7",
+          "md5": "b8de910aa5cd5cdc1c2bcea2085180db"
+        }
+      ]
+    }
+  ]
+}
