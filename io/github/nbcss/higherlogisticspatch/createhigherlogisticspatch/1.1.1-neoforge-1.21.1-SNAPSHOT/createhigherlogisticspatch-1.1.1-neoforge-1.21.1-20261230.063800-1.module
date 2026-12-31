@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.nbcss.higherlogisticspatch",
+    "module": "createhigherlogisticspatch",
+    "version": "1.1.1-neoforge-1.21.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createhigherlogisticspatch-1.1.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createhigherlogisticspatch-1.1.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 32918,
+          "sha512": "c6ba916cb6ee6dd9909f43a3b29e566475b4ead31a1cc80989322235af1f7f951f72a4cb64febe499d0b5c455b646b1a3d87c1485194ec3e5108fce9153d536f",
+          "sha256": "0a0425b2df38047005bdd52ed3429af61e4ebd6819b6b1441baf1780e3a3cb28",
+          "sha1": "579dfafa37eeba0b224c985fd050cd40d9bd5d1a",
+          "md5": "9054033208cb1568ae27b2ee471567ef"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createhigherlogisticspatch-1.1.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createhigherlogisticspatch-1.1.1-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 32918,
+          "sha512": "c6ba916cb6ee6dd9909f43a3b29e566475b4ead31a1cc80989322235af1f7f951f72a4cb64febe499d0b5c455b646b1a3d87c1485194ec3e5108fce9153d536f",
+          "sha256": "0a0425b2df38047005bdd52ed3429af61e4ebd6819b6b1441baf1780e3a3cb28",
+          "sha1": "579dfafa37eeba0b224c985fd050cd40d9bd5d1a",
+          "md5": "9054033208cb1568ae27b2ee471567ef"
+        }
+      ]
+    }
+  ]
+}

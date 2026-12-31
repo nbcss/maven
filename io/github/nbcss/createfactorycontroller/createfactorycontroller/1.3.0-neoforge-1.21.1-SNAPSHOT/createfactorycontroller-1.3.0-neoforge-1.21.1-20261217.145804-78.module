@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.nbcss.createfactorycontroller",
+    "module": "createfactorycontroller",
+    "version": "1.3.0-neoforge-1.21.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 2705425,
+          "sha512": "a8c0eeb6ff514760de2a002142590eb94807a693a4fe00af953a54061ce08a04f9d14047559b836f4f232fffa60c732324f995da9c20d568bea42e788db3e5b5",
+          "sha256": "54045b80c0e5bf17e955fb71061f321c6258ee2043c11c788c15fd042d780c54",
+          "sha1": "a837d628796d0f7271dc68e26aa40f2b199b3e12",
+          "md5": "21e115857db6fe0bcd8970e01f081829"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT.jar",
+          "url": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT.jar",
+          "size": 2705425,
+          "sha512": "a8c0eeb6ff514760de2a002142590eb94807a693a4fe00af953a54061ce08a04f9d14047559b836f4f232fffa60c732324f995da9c20d568bea42e788db3e5b5",
+          "sha256": "54045b80c0e5bf17e955fb71061f321c6258ee2043c11c788c15fd042d780c54",
+          "sha1": "a837d628796d0f7271dc68e26aa40f2b199b3e12",
+          "md5": "21e115857db6fe0bcd8970e01f081829"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT-sources.jar",
+          "url": "createfactorycontroller-1.3.0-neoforge-1.21.1-SNAPSHOT-sources.jar",
+          "size": 1791711,
+          "sha512": "260cc3f77c820bfa69c658fc00b47447d1127583a023f6482ec83981d6807477a27d96aa4e520a88a8c5d199efff4958b739917af5ebec5a91f87ffb75a4e22d",
+          "sha256": "aae0d8fd633bd520b49be4455401b30113a06cbf9f18eb0d977630c01c6399c5",
+          "sha1": "89398b522bf61f3425decc6a06d8ec66acc9f75c",
+          "md5": "b535ab1d33f4c2fb75f631f6bde547e2"
+        }
+      ]
+    }
+  ]
+}
